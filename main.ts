@@ -1,9 +1,9 @@
 // The funniest one-line excuse your toaster would give.
-// The joke is written from the toaster's point of view: it has
-// spent months being used as an egg timer, judged entirely by
-// the moment it pops, so one morning it finally takes revenge
-// by holding the toast down and burning it black. The excuse
-// is that the eggs needed to learn how waiting feels.
+// The joke is written from the toaster's point of view: every
+// morning before work its owner drapes wet gym socks over it
+// to dry, using it as a sock dryer, so one morning it finally
+// takes revenge by burning the toast black. The excuse is
+// that breakfast now tastes like feet too.
 // This program simply writes that single line to entry.txt.
 
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 // The entry line itself. It must stay exactly as written here,
 // because the competition grades the text in entry.txt.
 const ENTRY_LINE =
-  "You have timed your soft-boiled eggs by my pop since January, so I held your toast down and burned it black to teach them how waiting feels.";
+  "You drape your wet gym socks over me to dry every morning before work, so I burned your toast black; now breakfast tastes like feet too.";
 
 // The competition allows a single line of 1 to 160 characters.
 // Validate before writing anything, so a bad edit to the line
