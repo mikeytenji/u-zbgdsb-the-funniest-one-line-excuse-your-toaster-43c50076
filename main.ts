@@ -1,9 +1,9 @@
 // One-line excuse, told by the toaster itself.
 //
-// The grudge: every morning before work, the owner drapes wet
-// gym socks over the toaster so they dry on its warm body.
-// The toaster is breakfast equipment, not a laundry rack, so
-// one morning it burns the toast black in revenge. Breakfast
+// The grudge: every morning before work, the owner drapes sweaty
+// running socks over the toaster slots so they dry on its warm
+// body. The toaster is breakfast equipment, not a laundry rack,
+// so one morning it burns the toast black in revenge. Breakfast
 // now tastes like feet too, which is exactly the point.
 //
 // This program writes that single excuse line to entry.txt.
@@ -12,10 +12,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// The excuse itself, 136 characters. The judges read the text
+// The excuse itself, 149 characters. The judges read the text
 // in entry.txt, so this string must stay exactly as written.
 const EXCUSE =
-  "You drape your wet gym socks over me to dry every morning before work, so I burned your toast black; now breakfast tastes like feet too.";
+  "You drape your sweaty running socks over my slots to dry every morning before work, so I burned your toast black; now breakfast tastes like feet too.";
 
 // The competition gate accepts one line of 1 to 160 characters.
 // Check the excuse before writing, so a careless edit fails
